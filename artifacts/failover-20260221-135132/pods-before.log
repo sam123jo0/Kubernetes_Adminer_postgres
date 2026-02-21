@@ -1,0 +1,8 @@
+NAME                               READY   STATUS    RESTARTS      AGE    IP           NODE              NOMINATED NODE   READINESS GATES
+adminer-7d5c44c778-k99d7           1/1     Running   0             120m   10.42.0.33   desktop-6hqchfa   <none>           <none>
+adminer-7d5c44c778-nbrqk           1/1     Running   0             120m   10.42.0.32   desktop-6hqchfa   <none>           <none>
+adminer-7d5c44c778-snpqx           1/1     Running   0             120m   10.42.0.34   desktop-6hqchfa   <none>           <none>
+postgres-pgpool-7fdbdbd4bc-gw9nz   1/1     Running   1 (32m ago)   33m    10.42.0.42   desktop-6hqchfa   <none>           <none>
+postgres-pgpool-7fdbdbd4bc-v72sl   1/1     Running   1 (32m ago)   33m    10.42.0.41   desktop-6hqchfa   <none>           <none>
+postgres-postgresql-0              1/1     Running   0             32m    10.42.0.44   desktop-6hqchfa   <none>           <none>
+postgres-postgresql-1              1/1     Running   0             32m    10.42.0.43   desktop-6hqchfa   <none>           <none>

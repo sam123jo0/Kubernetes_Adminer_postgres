@@ -1,0 +1,6 @@
+dependencies:
+- name: postgresql-ha
+  repository: https://charts.bitnami.com/bitnami
+  version: 16.3.2
+digest: sha256:15eced212621178cb6739693512348b13e109ac446a6e8e396072a1e13c276fb
+generated: "2026-02-21T10:59:26.6699174Z"

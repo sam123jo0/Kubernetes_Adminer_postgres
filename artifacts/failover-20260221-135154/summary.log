@@ -1,0 +1,8 @@
+=== Failover Test Start: 2026-02-21T13:51:54.2154536+00:00 ===
+Namespace: default
+DB Host: postgres-pgpool
+DB Name: adminerdb
+Duration: 90 seconds
+Primary before failover: postgres-postgresql-1
+Deleting primary pod: postgres-postgresql-1 at 2026-02-21T13:52:50.6261732+00:00
+Primary after failover: postgres-postgresql-0

@@ -1,0 +1,5 @@
+=== Failover Test Start: 2026-02-21T13:51:32.5733384+00:00 ===
+Namespace: default
+DB Host: postgres-pgpool
+DB Name: adminerdb
+Duration: 90 seconds

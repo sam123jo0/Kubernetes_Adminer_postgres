@@ -1,0 +1,19 @@
+pgbench (17.8 (Debian 17.8-1.pgdg13+1), server 17.6)
+starting vacuum...end.
+progress: 5.0 s, 71.4 tps, lat 337.545 ms stddev 284.899, 0 failed
+progress: 10.0 s, 101.8 tps, lat 309.986 ms stddev 255.287, 0 failed
+progress: 15.0 s, 71.6 tps, lat 478.211 ms stddev 637.179, 0 failed
+progress: 20.0 s, 123.6 tps, lat 303.162 ms stddev 528.328, 0 failed
+transaction type: <builtin: TPC-B (sort of)>
+scaling factor: 1
+query mode: simple
+number of clients: 35
+number of threads: 4
+maximum number of tries: 1
+duration: 20 s
+number of transactions actually processed: 1877
+number of failed transactions: 0 (0.000%)
+latency average = 351.025 ms
+latency stddev = 459.632 ms
+initial connection time = 1374.044 ms
+tps = 98.800019 (without initial connection time)

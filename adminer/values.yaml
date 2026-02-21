@@ -1,0 +1,30 @@
+image:
+  repository: adminer
+  tag: "latest"
+  pullPolicy: IfNotPresent
+
+replicaCount: 3
+
+service:
+  type: LoadBalancer
+  port: 8080
+  loadBalancerIP: "127.0.0.1"
+  allocateLoadBalancerNodePorts: false
+  annotations: {}
+  sessionAffinity: ClientIP
+  sessionAffinityConfig:
+    clientIP:
+      timeoutSeconds: 10800
+
+podDisruptionBudget:
+  enabled: true
+  minAvailable: 2
+
+topologySpreadConstraints:
+  enabled: true
+  maxSkew: 1
+  topologyKey: kubernetes.io/hostname
+  whenUnsatisfiable: ScheduleAnyway
+
+env:
+  ADMINER_DEFAULT_SERVER: postgres-pgpool

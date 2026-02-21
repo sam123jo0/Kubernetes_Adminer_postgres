@@ -1,0 +1,11 @@
+apiVersion: v2
+name: postgres
+description: A Helm chart for PostgreSQL HA
+type: application
+version: 0.1.0
+appVersion: "15"
+dependencies:
+  - name: postgresql-ha
+    version: ">=0.0.0"
+    repository: "https://charts.bitnami.com/bitnami"
+    condition: ha.enabled

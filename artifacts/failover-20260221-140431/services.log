@@ -1,0 +1,6 @@
+NAME                           TYPE           CLUSTER-IP      EXTERNAL-IP     PORT(S)          AGE
+adminer                        LoadBalancer   10.43.124.181   192.168.127.2   8080:31803/TCP   4h26m
+kubernetes                     ClusterIP      10.43.0.1       <none>          443/TCP          6d
+postgres-pgpool                ClusterIP      10.43.157.27    <none>          5432/TCP         142m
+postgres-postgresql            ClusterIP      10.43.176.43    <none>          5432/TCP         142m
+postgres-postgresql-headless   ClusterIP      None            <none>          5432/TCP         142m

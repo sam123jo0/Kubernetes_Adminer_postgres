@@ -1,0 +1,7 @@
+=== Failover Test Start: 2026-02-21T14:04:31.4851383+00:00 ===
+Namespace: default
+DB Host: postgres-pgpool
+DB Name: adminerdb
+Duration: 120 seconds
+Ramp mode: enabled (start=5 step=5 max=100 stepDuration=20 failureThreshold=1)
+Primary before failover: postgres-postgresql-0

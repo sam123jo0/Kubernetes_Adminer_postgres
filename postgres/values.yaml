@@ -1,0 +1,71 @@
+ha:
+  enabled: true
+
+legacy:
+  enabled: false
+
+secrets:
+  name: postgres-credentials
+  username: postgres
+  password: "mypassword"
+  database: adminerdb
+  repmgrPassword: "repmgr-password"
+  pgpoolAdminPassword: "pgpool-admin-password"
+  pgpoolSrCheckPassword: "pgpool-sr-check-password"
+
+global:
+  postgresql:
+    existingSecret: postgres-credentials
+  pgpool:
+    existingSecret: postgres-credentials
+
+# Legacy single-node settings (used only when legacy.enabled=true)
+image:
+  repository: postgres
+  tag: "15"
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 5432
+
+persistence:
+  enabled: true
+  size: 8Gi
+
+auth:
+  postgresPassword: "mypassword"
+  database: adminerdb
+
+postgresql-ha:
+  fullnameOverride: postgres
+  postgresql:
+    image:
+      registry: docker.io
+      repository: bitnamilegacy/postgresql-repmgr
+      tag: 17.6.0-debian-12-r2
+    username: postgres
+    password: ""
+    database: adminerdb
+    repmgrPassword: ""
+    existingSecret: postgres-credentials
+    replicaCount: 2
+    syncReplication: true
+    podAntiAffinityPreset: soft
+    persistence:
+      enabled: true
+      size: 8Gi
+      accessModes:
+        - ReadWriteOnce
+    topologySpreadConstraints: []
+  pgpool:
+    image:
+      registry: docker.io
+      repository: bitnamilegacy/pgpool
+      tag: 4.6.3-debian-12-r0
+    existingSecret: postgres-credentials
+    replicaCount: 2
+    podAntiAffinityPreset: ""
+    topologySpreadConstraints: []
+  persistence:
+    storageClass: ""
